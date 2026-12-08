@@ -31,4 +31,4 @@ Nothing here targets anyone else's property, cards, badges, or systems.
 - Device: Flipper Zero — in hand since Dec 8, 2026
 - Storage: 32 GB microSD
 - Firmware: Momentum Dev d3f89dfe (build 18.08.2026), flashed over official 1.5.1 on day one
-- Latest note: `002` — Momentum Dev install
+- Latest note: `003` — first Bad KB run (demo_windows, own laptop)

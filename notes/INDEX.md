@@ -6,3 +6,4 @@ One file per session, numbered in order.
 |---|------|------|------|
 | 001 | 2026-12-08 | [Setup and first power-on](001-setup-and-first-power-on.md) | Setup |
 | 002 | 2026-12-08 | [Momentum Dev install](002-momentum-dev-install.md) | Firmware |
+| 003 | 2026-12-08 | [First Bad KB run: demo_windows](003-first-badkb-demo-windows.md) | BadUSB |
