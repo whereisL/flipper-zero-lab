@@ -2,9 +2,9 @@
 
 A learning journal for my Flipper Zero — one note per session, written as I go.
 
-I'm a cybersecurity beginner. This repo is how I learn the device: infrared,
-NFC, RFID, Sub-GHz, BadUSB, and GPIO, one protocol at a time, on my own
-devices only. The Flipper is my everyday carry and my lab at the same time.
+One device. Six protocols. Everything here was learned by doing —
+infrared, NFC, RFID, Sub-GHz, BadUSB, and GPIO, one at a time,
+on my own devices only.
 
 ## How this repo works
 
