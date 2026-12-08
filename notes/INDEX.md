@@ -1,6 +1,6 @@
 # Notes Index
 
-One file per session, numbered in order. Template: [`../TEMPLATE.md`](../TEMPLATE.md)
+One file per session, numbered in order.
 
 | # | Date | Note | Tool |
 |---|------|------|------|

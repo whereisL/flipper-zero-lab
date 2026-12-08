@@ -9,7 +9,7 @@ on my own devices only.
 ## How this repo works
 
 - Every testing session becomes one numbered note in [`notes/`](notes/).
-- Every note follows the same shape — see [`TEMPLATE.md`](TEMPLATE.md):
+- Every note follows the same shape:
   what I did, what it actually does, what clicked, what broke, what's next.
 - Mistakes stay in the notes. Clean notes look copied. These are real.
 
