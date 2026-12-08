@@ -28,8 +28,7 @@ Nothing here targets anyone else's property, cards, badges, or systems.
 
 ## Status
 
-- Device: Flipper Zero — arriving Dec 8, 2026
+- Device: Flipper Zero — in hand since Dec 8, 2026
 - Storage: 32 GB microSD
-- Firmware plan: start on official firmware, learn the stock device first,
-  then move to Momentum
-- First note: `001` — setup and first power-on
+- Firmware: Official 1.5.1. Custom firmware later, after stock makes sense.
+- Latest note: `001` — setup and first power-on
