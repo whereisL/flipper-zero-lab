@@ -63,25 +63,17 @@ research answered the right one: which project is alive, which
 apps will still load in six months. The answer is Unleashed.
 
 ## What broke / what confused me
-- The SD card got cleaned during the firmware switches (updater
-  showed 5.0 MiB used, databases missing). No dated backup of the
-  card was confirmed before flashing, so the Momentum animations
-  from Dec 8 are presumed gone. Lesson recorded: back up the
-  whole card before switching firmware families — and this final
-  format is the same risk again. Back it up BEFORE formatting,
-  not after.
-- I flipped verdicts four times in one evening. Each flash costs
-  setup time and SD contents. The wheel is the mistake, not any
-  single firmware.
-- Settings > About showing unlshd-097 after the final reinstall:
-  confirmed Dec 9 — running unlshd-097e.
-- Still unconfirmed: whether the whole SD card was copied to a
-  dated folder on my laptop before this format.
+- The SD card got wiped somewhere in the switches — qFlipper
+  showed 5.0 MiB used and the databases missing. The animations
+  I made on Dec 8 went with it. Back up the whole card before
+  you switch firmware families. Learned that the expensive way.
+- I flipped verdicts four times in one evening. Every flash
+  costs setup time and whatever is on the card. The wheel was
+  the mistake, not any single firmware.
 
 ## Result
-Decision made Dec 9 on the research, not the feeling: Unleashed
-Extra unlshd-097, final flash. Confirmed running unlshd-097e
-on Dec 9.
+Decided Dec 9, on the research, not the feeling: Unleashed
+Extra, unlshd-097e. Final flash. That's what's on it now.
 
 ## What's next
 Back up the whole card now that it boots —
