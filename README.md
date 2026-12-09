@@ -30,5 +30,5 @@ Nothing here targets anyone else's property, cards, badges, or systems.
 
 - Device: Flipper Zero — in hand since Dec 8, 2026
 - Storage: 32 GB microSD
-- Firmware: Momentum Dev d3f89dfe (build 18.08.2026), flashed over official 1.5.1 on day one
+- Firmware: Unleashed unlshd-097 (Extra pack) — settled Dec 9, 2026, after the Dec 8 firmware wheel (see Note 004)
 - Latest note: `005` — Infrared: my room's LED lights
