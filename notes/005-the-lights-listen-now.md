@@ -14,8 +14,10 @@ put it down.
 
 ## what i did
 1. opened infrared.
-2. pointed it at the lights in my room.
-3. changed the colors. from my desk.
+2. didn't learn the original remote — used the universal
+   one built into the flipper.
+3. pointed it at the lights in my room.
+4. changed the colors. from my desk.
 
 ## how it actually works
 led remotes are infrared, same as tv remotes. timed flashes
@@ -36,9 +38,9 @@ the room i actually live in, answering to the device in
 my pocket.
 
 ## what went wrong
-honestly, i don't even remember if i learned the remote or
-used a saved file. it worked, i got excited, the detail's
-gone. whatever. it works.
+nothing broke. the only gap was mine — for a day i couldn't
+remember if i'd learned the remote or used the universal one.
+it was the universal. now it's written down.
 
 ## verdict
 **works.** room leds, controlled by the flipper.
