@@ -36,9 +36,9 @@ the room i actually live in, answering to the device in
 my pocket.
 
 ## what went wrong
-i didn't write down whether the signals came from learning
-the original remote or from a saved file. sloppy. next time
-i write it down when it happens, not after.
+honestly, i don't even remember if i learned the remote or
+used a saved file. it worked, i got excited, the detail's
+gone. whatever. it works.
 
 ## verdict
 **works.** room leds, controlled by the flipper.
