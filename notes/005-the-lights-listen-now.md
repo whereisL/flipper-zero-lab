@@ -38,9 +38,8 @@ the room i actually live in, answering to the device in
 my pocket.
 
 ## what went wrong
-nothing broke. the only gap was mine — for a day i couldn't
-remember if i'd learned the remote or used the universal one.
-it was the universal. now it's written down.
+nothing. it worked first try — the universal database already
+had my lights in it.
 
 ## verdict
 **works.** room leds, controlled by the flipper.
