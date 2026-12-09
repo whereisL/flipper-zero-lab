@@ -1,17 +1,9 @@
-# 004 — The firmware wheel: Unleashed, Momentum, Unleashed Extra, Momentum, Unleashed Extra [DRAFT — do not push yet]
+# 004 — The firmware wheel: Unleashed, Momentum, Unleashed Extra, Momentum, Unleashed Extra
 
 **Date:** 2026-12-08–09
-**Firmware:** Unleashed (bare test) → Momentum Dev d3f89dfe → Unleashed Extra unlshd-097 → Momentum Dev reinstall → Unleashed Extra unlshd-097 (final — pending confirmation)
+**Firmware:** Unleashed (bare test) → Momentum Dev d3f89dfe → Unleashed Extra unlshd-097 → Momentum Dev reinstall → Unleashed Extra unlshd-097e (final, confirmed Dec 9)
 **Tool used:** Firmware — qFlipper / Web Updater
 **Target:** My own Flipper Zero
-
-> DRAFT — written from Lucas's Flipper chat reports on Dec 8–9, 2026.
-> Final flash NOT yet confirmed: he said "gonna format and re up
-> on unleashed extra" at 11:48 CT Dec 9. Do not push to
-> whereisL/flipper-zero-lab until Settings > About shows 097,
-> and fill in the backup unknown below first. This draft
-> supersedes the Dec 9 morning version that ended on Momentum —
-> that ending is no longer true.
 
 ## What I was trying to do
 Decide the firmware question with my own hands instead of taking
