@@ -1,81 +1,84 @@
-# 004 — The firmware wheel: settled on Unleashed Extra
+# 004 — the wheel
 
-**Date:** 2026-12-08–09
-**Firmware:** Unleashed (bare) → Momentum Dev d3f89dfe → Unleashed Extra unlshd-097 → Momentum Dev again → Unleashed Extra unlshd-097e (final)
-**Tool used:** Firmware — qFlipper / Web Updater
-**Target:** My own Flipper Zero
+**date:** 2026-12-08–09
+**firmware:** unleashed (bare) → momentum dev d3f89dfe → unleashed extra unlshd-097 → momentum dev again → unleashed extra unlshd-097e (final)
+**tool:** firmware — qFlipper / web updater
+**target:** my own flipper zero
 
-**TL;DR:** I flashed back and forth four times in one night like an idiot, then stopped guessing, did the research, and landed on Unleashed Extra for real reasons.
+**in one line:** i flashed back and forth four times in one night, then stopped guessing and read the evidence instead.
 
-## Why this one
-Everyone online has an opinion about Momentum vs Unleashed.
-I didn't want an opinion. I wanted to know which one is actually
-better, so I ran both. Then I ran both again. Then I did the
-reading I should have done first.
+## why
+everyone online has an opinion about momentum vs unleashed.
+i didn't want an opinion. i wanted to know. so i ran both.
+then i ran both again. then i did the reading i should have
+done first.
 
-## What I did
-1. Flashed Unleashed, bare build, for a quick test. Felt empty.
-   Verdict: Momentum has more things.
-2. Flashed back to Momentum Dev d3f89dfe, added animations.
-   Named the Flipper **Finesse** — passport: Mood happy, Level 3.
-3. Got suspicious. Momentum felt outdated, so I checked: last
-   stable December 2025, dev build's last heartbeat August 2026.
-   Meanwhile Unleashed dropped unlshd-097 on Dec 6 and has about
-   23k stars to Momentum's 9.4k. The crowd is somewhere, and it
-   isn't on Momentum.
-4. Flashed Unleashed again — this time the Extra pack, the one
-   with the extra base apps. Booted it, used it. Verdict: this
-   has more stuff. An hour later, verdict flipped again:
-   Momentum is better. Started reinstalling Momentum.
-5. Dec 9, I stopped flipping and asked for real research
-   instead. Maintenance, stability, apps, protocols, future.
-6. Read the verdict, formatted the card, and installed
-   Unleashed Extra unlshd-097e as the final flash.
+## what i did
+1. unleashed, bare build. quick test. felt empty.
+   verdict: momentum has more things.
+2. back to momentum dev d3f89dfe. added animations.
+   named her **finesse** — passport: mood happy, level 3.
+3. got suspicious. momentum felt old, so i checked. last
+   stable: december 2025. dev build's last heartbeat:
+   august 2026. meanwhile unleashed dropped unlshd-097 on
+   dec 6 and sits at ~23k stars to momentum's ~9.4k.
+   the crowd is somewhere. it isn't on momentum.
+4. unleashed again — the extra pack this time, the one with
+   the extra base apps. booted it, used it. verdict: this
+   has more stuff. an hour later the verdict flipped again.
+   started reinstalling momentum.
+5. dec 9: stopped flipping. asked for research instead —
+   maintenance, stability, apps, protocols, future.
+6. read it. formatted the card. installed unleashed extra
+   unlshd-097e. final.
 
-## What it actually does
-Unleashed is close to stock with the locks removed — stable,
-fresh releases, strong on Sub-GHz. Momentum is the toybox:
-settings app, asset packs, fonts, menu layouts, animations.
-The bare Unleashed build felt empty because it was bare.
-The Extra pack is the real Unleashed. That one detail poisoned
-my whole first test.
+## how it actually works
+unleashed is close to stock with the locks removed — stable,
+fresh, strong on sub-ghz. momentum is the toybox: settings
+app, asset packs, fonts, menu layouts, animations. the bare
+unleashed build felt empty because it was bare. the extra
+pack is the real unleashed. that one detail poisoned my
+whole first test.
 
-## The research, because feelings weren't cutting it
-- Unleashed shipped 8 stable releases between July and
-  December 2026. Momentum's last stable is December 31, 2025,
+## the part nobody tells you
+the research, since feelings weren't cutting it:
+
+- unleashed shipped 8 stable releases between july and
+  december 2026. momentum's last stable is december 31, 2025,
   and the project has barely moved in months.
-- Unleashed runs API 88.30, tracking official firmware 1.5.1.
-  Momentum is stuck on API 87.1 — and new apps built for the
-  current catalog simply don't load on it. Developers ship
-  Momentum as the legacy file now.
-- Unleashed with the Extra pack carries roughly 226 apps out
-  of the box. Momentum carries about 183.
-- Sub-GHz isn't close. Unleashed kept adding protocols all
-  through fall 2026. Momentum's set is mostly old Unleashed
-  work, frozen last December.
-- Momentum wins exactly one thing: customization. How the
-  device feels to open. That's real, and it's not enough.
+- unleashed runs api 88.30, tracking official 1.5.1.
+  momentum is stuck on api 87.1 — new apps built for the
+  current catalog don't load on it. developers ship momentum
+  as the legacy file now.
+- unleashed with the extra pack: ~226 apps out of the box.
+  momentum: ~183.
+- sub-ghz isn't close. unleashed kept adding protocols all
+  through fall 2026. momentum's set is mostly old unleashed
+  work, frozen last december.
+- momentum wins one thing. customization. how it feels to
+  open. real, and not enough.
 
-## What clicked
-My own test gave me the wrong answer because I tested the wrong
-build. And the question I kept asking — "which feels better
-tonight" — was the wrong question. The right one is: which
-project is alive, and which apps still load in six months.
+## what clicked
+my own test gave me the wrong answer because i tested the
+wrong build. and the question i kept asking — which feels
+better tonight — was the wrong question. the right one:
+which project is alive, and which apps still load in
+six months.
 
-## What broke / what confused me
-- The SD card got wiped somewhere in the switches — qFlipper
-  showed 5.0 MiB used and the databases missing. The animations
-  I made on Dec 8 went with it. Back up the whole card before
-  you switch firmware families. Learned that the expensive way.
-- Four verdicts in one evening. Every flash costs setup time
-  and whatever is on the card. The wheel was the mistake, not
-  any single firmware.
+## what went wrong
+- the card got wiped somewhere in the switches. qFlipper
+  showed 5.0 MiB used, databases missing. the animations i
+  made on dec 8 went with it. back up the whole card before
+  you switch firmware families. learned that the expensive way.
+- four verdicts in one evening. every flash costs setup time
+  and whatever is on the card. the wheel was the mistake,
+  not any single firmware.
 
-## Result
-**Verdict:** Settled. Unleashed Extra, unlshd-097e, decided on
-evidence instead of vibes. That's what's on Finesse now.
+## verdict
+**settled.** unleashed extra, unlshd-097e. decided on evidence
+instead of vibes. that's what's on finesse now.
 
-## What's next
-Back up the whole card so this stays the final flash. Then
-infrared: the universal remote hunt. My dog ate the actual TV
-remote, so the Flipper's built-in TV database gets the job.
+## next
+back up the whole card so this stays the final flash.
+then infrared: the universal remote hunt. my dog ate the
+tv remote, so the database gets the job.
