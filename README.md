@@ -33,4 +33,4 @@ or systems.
 - device: flipper zero — in hand since dec 8, 2026. her name is finesse.
 - storage: 32 GB microSD
 - firmware: unleashed unlshd-097 (extra pack) — settled dec 9, 2026, after the dec 8 firmware wheel (see note 004)
-- latest note: `005` — the lights listen now
+- latest note: `006` — the card with no numbers
